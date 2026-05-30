@@ -1,7 +1,11 @@
-Name,Age,City,Salary
-John,25,New York,50000
-Alice,30,London,60000
-Bob,28,Toronto,55000
-Emma,35,Sydney,70000
-David,40,Berlin,80000
-Sophia,29,Paris,62000
+Name,Age,City,Salary,Department,Experience
+John,25,New York,50000,IT,2
+Alice,30,London,60000,HR,5
+Bob,28,Toronto,55000,Finance,3
+Emma,35,Sydney,70000,IT,8
+David,40,Berlin,80000,Management,12
+Sophia,29,Paris,62000,HR,4
+Michael,32,Tokyo,65000,IT,6
+Olivia,27,Dubai,54000,Finance,2
+James,38,Singapore,78000,Management,10
+Emily,31,Amsterdam,61000,Marketing,5

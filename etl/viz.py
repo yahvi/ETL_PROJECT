@@ -1,25 +1,24 @@
 import matplotlib.pyplot as plt
+import os
 
 def create_visualization(df):
 
-    print("Creating charts and reports...")
+    print("Generating visualization...")
 
-    # Create bar chart
-    df['salary'].plot(kind='bar')
+    os.makedirs("reports/charts", exist_ok=True)
 
-    plt.title("Employee Salary Report")
+    plt.figure(figsize=(8, 5))
 
-    plt.xlabel("Employee Index")
+    plt.bar(df["name"], df["salary"])
 
+    plt.title("Salary by Employee")
+    plt.xlabel("Employee")
     plt.ylabel("Salary")
 
-    # Save graph
-    plt.savefig('reports/summary.png')
+    plt.tight_layout()
 
-    # Create HTML report
-    html = df.to_html()
+    plt.savefig("reports/charts/summary.png")
 
-    with open('reports/report.html', 'w') as f:
-        f.write(html)
+    plt.close()
 
-    print("Reports generated successfully.")
+    print("Chart saved successfully.")
